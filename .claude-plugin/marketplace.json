@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Unofficial Agent Skills for Evidence.dev by Devkind: charts, inputs, maps, data sources, CLI and custom components for AI coding agents.",
-    "version": "1.0.3"
+    "version": "1.0.4"
   },
   "plugins": [
     {
