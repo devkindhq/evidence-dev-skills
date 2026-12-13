@@ -1,6 +1,7 @@
 {
   "name": "evidence-dev-skills",
   "displayName": "Evidence Skills by Devkind",
+  "icon": "./.claude-plugin/icon.png",
   "description": "Unofficial Agent Skills for Evidence.dev by Devkind: charts, inputs, maps, data sources, CLI and custom components for AI coding agents.",
   "version": "1.0.3",
   "author": {
