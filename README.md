@@ -1,8 +1,8 @@
-# Evidence.dev Skills: Agent Skills for Evidence.dev
+# Evidence Skills by Devkind: Agent Skills for Evidence.dev
 
 Agent Skills for [Evidence.dev](https://docs.evidence.dev), the SQL-first analytics framework. Nine skills that teach AI coding agents (Claude Code, skills.sh-compatible agents, any agent that reads SKILL.md files) to build Evidence pages, charts, inputs, maps and data sources correctly.
 
-Built by [Devkind](https://devkind.com.au). Maintained by Kazim Ali. Follows the [Agent Skills](https://agentskills.io) convention: every skill is a `skills/<name>/SKILL.md` with `name` + `description` frontmatter, so it drops straight into Claude Code, skills.sh, or your own agent runtime.
+Built by [Devkind](https://devkind.com.au). Maintained by Kazim Ali. An unofficial community project, not affiliated with or endorsed by Evidence. Follows the [Agent Skills](https://agentskills.io) convention: every skill is a `skills/<name>/SKILL.md` with `name` + `description` frontmatter, so it drops straight into Claude Code, skills.sh, or your own agent runtime.
 
 ## What you get
 

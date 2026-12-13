@@ -1,8 +1,8 @@
 {
   "name": "evidence-dev-skills",
-  "displayName": "Evidence Dev Skills",
-  "description": "Agent Skills for Evidence.dev: charts, inputs, maps, data sources, CLI and custom components for AI coding agents.",
-  "version": "1.0.1",
+  "displayName": "Evidence Skills by Devkind",
+  "description": "Unofficial Agent Skills for Evidence.dev by Devkind: charts, inputs, maps, data sources, CLI and custom components for AI coding agents.",
+  "version": "1.0.2",
   "author": {
     "name": "Devkind",
     "url": "https://devkind.com.au"
